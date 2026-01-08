@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Request a free quote for your painting project">
+    <title>Request Quote - Professional Painting Company</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="nav-container">
+                <a href="index.html" class="logo">PaintPro</a>
+                <button class="mobile-menu-toggle" aria-label="Toggle menu">☰</button>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="team.html">Our Team</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="quote.html" class="btn btn-primary active">Get Quote</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" style="padding: 100px 0 60px;">
+        <div class="container">
+            <h1>Request a Free Quote</h1>
+            <p>Get a detailed estimate for your painting project</p>
+        </div>
+    </section>
+
+    <!-- Quote Form Section -->
+    <section style="padding: 80px 0;">
+        <div class="container">
+            <div style="max-width: 900px; margin: 0 auto;">
+                <div class="section-title">
+                    <h2>Project Details</h2>
+                    <p>Fill out the form below and we'll get back to you with a detailed quote</p>
+                </div>
+
+                <form id="quoteForm" class="form-section" style="background: var(--white); padding: 3rem; border-radius: 10px; box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); margin-top: 3rem;">
+                    <!-- Project Type -->
+                    <div class="form-group">
+                        <label for="projectType">Project Type *</label>
+                        <select id="projectType" name="projectType" required>
+                            <option value="">Select project type</option>
+                            <option value="residential-interior">Residential - Interior</option>
+                            <option value="residential-exterior">Residential - Exterior</option>
+                            <option value="residential-both">Residential - Both Interior & Exterior</option>
+                            <option value="commercial-interior">Commercial - Interior</option>
+                            <option value="commercial-exterior">Commercial - Exterior</option>
+                            <option value="commercial-both">Commercial - Both Interior & Exterior</option>
+                            <option value="manpower-only">Manpower Services Only</option>
+                            <option value="custom-finish">Custom Finishes</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <!-- Property Details -->
+                    <h3 style="margin: 2rem 0 1rem; color: var(--dark-color);">Property Details</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="propertyType">Property Type *</label>
+                            <select id="propertyType" name="propertyType" required>
+                                <option value="">Select property type</option>
+                                <option value="house">House</option>
+                                <option value="apartment">Apartment</option>
+                                <option value="condo">Condominium</option>
+                                <option value="office">Office Building</option>
+                                <option value="retail">Retail Space</option>
+                                <option value="warehouse">Warehouse</option>
+                                <option value="restaurant">Restaurant</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="squareFootage">Approximate Square Footage *</label>
+                            <input type="number" id="squareFootage" name="squareFootage" placeholder="e.g., 2000" required min="1">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="rooms">Number of Rooms/Areas</label>
+                            <input type="number" id="rooms" name="rooms" placeholder="e.g., 5" min="1">
+                        </div>
+                        <div class="form-group">
+                            <label for="floors">Number of Floors</label>
+                            <input type="number" id="floors" name="floors" placeholder="e.g., 2" min="1">
+                        </div>
+                    </div>
+
+                    <!-- Manpower Requirements -->
+                    <h3 style="margin: 2rem 0 1rem; color: var(--dark-color);">Manpower Requirements</h3>
+                    <div class="form-group">
+                        <label for="workersNeeded">Number of Workers Needed</label>
+                        <select id="workersNeeded" name="workersNeeded">
+                            <option value="">Select number of workers</option>
+                            <option value="1-2">1-2 workers</option>
+                            <option value="3-5">3-5 workers</option>
+                            <option value="6-10">6-10 workers</option>
+                            <option value="10+">10+ workers</option>
+                            <option value="not-sure">Not sure - need recommendation</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="timeline">Preferred Timeline *</label>
+                        <select id="timeline" name="timeline" required>
+                            <option value="">Select timeline</option>
+                            <option value="asap">As soon as possible</option>
+                            <option value="1-2weeks">Within 1-2 weeks</option>
+                            <option value="1month">Within 1 month</option>
+                            <option value="2-3months">2-3 months</option>
+                            <option value="flexible">Flexible</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="projectDescription">Project Description *</label>
+                        <textarea id="projectDescription" name="projectDescription" rows="5" placeholder="Please describe your project in detail, including any specific requirements, colors, or special considerations..." required></textarea>
+                    </div>
+
+                    <!-- Contact Information -->
+                    <h3 style="margin: 2rem 0 1rem; color: var(--dark-color);">Contact Information</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">First Name *</label>
+                            <input type="text" id="firstName" name="firstName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="lastName">Last Name *</label>
+                            <input type="text" id="lastName" name="lastName" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="address">Property Address *</label>
+                        <input type="text" id="address" name="address" placeholder="Street address, City, State, ZIP" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="preferredContact">Preferred Contact Method</label>
+                        <select id="preferredContact" name="preferredContact">
+                            <option value="email">Email</option>
+                            <option value="phone">Phone</option>
+                            <option value="either">Either</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="bestTime">Best Time to Contact</label>
+                        <select id="bestTime" name="bestTime">
+                            <option value="morning">Morning (8 AM - 12 PM)</option>
+                            <option value="afternoon">Afternoon (12 PM - 5 PM)</option>
+                            <option value="evening">Evening (5 PM - 8 PM)</option>
+                            <option value="anytime">Anytime</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="additionalNotes">Additional Notes or Questions</label>
+                        <textarea id="additionalNotes" name="additionalNotes" rows="4" placeholder="Any additional information, questions, or special requirements..."></textarea>
+                    </div>
+
+                    <div style="background: var(--light-color); padding: 1.5rem; border-radius: 5px; margin-bottom: 1.5rem;">
+                        <p style="font-size: 0.9rem; color: var(--text-color); margin: 0;">
+                            <strong>Note:</strong> After submitting this form, one of our team members will contact you within 24 hours to discuss your project and provide a detailed quote. We may also schedule a free on-site consultation if needed.
+                        </p>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="width: 100%; font-size: 1.1rem; padding: 15px;">Submit Quote Request</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Get a Quote -->
+    <section style="background: var(--light-color); padding: 60px 0;">
+        <div class="container">
+            <div class="section-title">
+                <h2>Why Request a Quote?</h2>
+            </div>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-top: 3rem;">
+                <div style="text-align: center; padding: 2rem;">
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">💰</div>
+                    <h3>Transparent Pricing</h3>
+                    <p>Get a detailed breakdown of costs with no hidden fees</p>
+                </div>
+                <div style="text-align: center; padding: 2rem;">
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">📋</div>
+                    <h3>Detailed Estimate</h3>
+                    <p>Understand exactly what's included in your project</p>
+                </div>
+                <div style="text-align: center; padding: 2rem;">
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">⏱️</div>
+                    <h3>Timeline Planning</h3>
+                    <p>Know when your project will start and finish</p>
+                </div>
+                <div style="text-align: center; padding: 2rem;">
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">✅</div>
+                    <h3>No Obligation</h3>
+                    <p>Free quotes with no commitment required</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>PaintPro</h3>
+                    <p>Your trusted partner for professional painting and manpower services. Quality craftsmanship, reliable service, exceptional results.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <a href="index.html">Home</a>
+                    <a href="services.html">Services</a>
+                    <a href="gallery.html">Gallery</a>
+                    <a href="about.html">About Us</a>
+                    <a href="team.html">Our Team</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p>📞 (555) 123-4567</p>
+                    <p>📧 info@paintpro.com</p>
+                    <p>📍 123 Paint Street, City, State 12345</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Business Hours</h3>
+                    <p>Monday - Friday: 8:00 AM - 6:00 PM</p>
+                    <p>Saturday: 9:00 AM - 4:00 PM</p>
+                    <p>Sunday: Closed</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 PaintPro. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/form-validation.js"></script>
+</body>
+</html>
+
